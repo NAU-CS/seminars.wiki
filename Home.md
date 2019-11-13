@@ -8,7 +8,7 @@ The goal of the lightning talk series is to have our faculty members to give sho
 
 Please find the schedule for our next Lightning Talk events:
 
-| Date         | Room          | Presenters (max. 3/day)       |
-|--------------|---------------|-------------------------------|
-| Nov-18-2019  | SICCS 223     | Dr. Eck Doerry                |
-| Nov-18-2019  |               | Dr. Morgan Vigil-Hayes        |
+| Date - Time          | Room          | Presenters (max. 3/day)       |
+|----------------------|---------------|-------------------------------|
+| Nov-18-2019 - 4:40PM | SICCS 223     | Dr. Eck Doerry                |
+| Nov-18-2019 - 4:40PM |               | Dr. Morgan Vigil-Hayes        |
