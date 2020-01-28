@@ -16,14 +16,14 @@ Here are the upcoming events. Feel free to add your name or igor.steinmacher@nau
 | Date - Time          | Room          | Presenters (max. 3/day)       |
 |----------------------|---------------|-------------------------------|
 | Feb-3-2019 - 4:40PM  | SICCS #223    | Dr. Morgan Vigil-Hayes        |
-| .                     |               | <YOUR NAME HERE>        |
-| .                     |               | <YOUR NAME HERE>        |
-| Mar-2-2020 - 4:40PM  | SICCS #223    | <YOUR NAME HERE>        |
-| .                     |               | <YOUR NAME HERE>        |
-| .                     |               | <YOUR NAME HERE>        |
-| Apr-6-2020 - 4:40PM  | SICCS #223    | <YOUR NAME HERE>        |
-| .                     |               | <YOUR NAME HERE>        |
-| .                     |               | <YOUR NAME HERE>        |
-| May-4-2020 - 4:40PM  | SICCS #223    | <YOUR NAME HERE>        |
-| .                     |               | <YOUR NAME HERE>        |
-| .                     |               | <YOUR NAME HERE>        |
+| .                    |               | YOUR NAME HERE        |
+| .                    |               | YOUR NAME HERE        |
+| Mar-2-2020 - 4:40PM  | SICCS #223    | YOUR NAME HERE        |
+| .                    |               | YOUR NAME HERE        |
+| .                    |               | YOUR NAME HERE        |
+| Apr-6-2020 - 4:40PM  | SICCS #223    | YOUR NAME HERE        |
+| .                    |               | YOUR NAME HERE        |
+| .                    |               | YOUR NAME HERE        |
+| May-4-2020 - 4:40PM  | SICCS #223    | YOUR NAME HERE        |
+| .                    |               | YOUR NAME HERE        |
+| .                    |               | YOUR NAME HERE        |
