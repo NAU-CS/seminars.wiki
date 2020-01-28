@@ -18,16 +18,12 @@ Here are the upcoming events. Feel free to add your name or igor.steinmacher@nau
 | Feb-3-2019 - 4:40PM  |               | Dr. Morgan Vigil-Hayes        |
 | Feb-3-2019 - 4:40PM  |               | <YOUR NAME HERE>        |
 | Feb-3-2019 - 4:40PM  |               | <YOUR NAME HERE>        |
-|--- | --- | --- |
 | Mar-2-2020 - 4:40PM  |               | <YOUR NAME HERE>        |
 | Mar-2-2020 - 4:40PM  |               | <YOUR NAME HERE>        |
 | Mar-2-2020 - 4:40PM  |               | <YOUR NAME HERE>        |
-|--- | --- | --- |
 | Apr-6-2020 - 4:40PM  |               | <YOUR NAME HERE>        |
 | Apr-6-2020 - 4:40PM  |               | <YOUR NAME HERE>        |
 | Apr-6-2020 - 4:40PM  |               | <YOUR NAME HERE>        |
-|--- | --- | --- |
 | May-4-2020 - 4:40PM  |               | <YOUR NAME HERE>        |
 | May-4-2020 - 4:40PM  |               | <YOUR NAME HERE>        |
 | May-4-2020 - 4:40PM  |               | <YOUR NAME HERE>        |
-|--- | --- | --- |
