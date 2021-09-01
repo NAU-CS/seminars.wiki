@@ -10,9 +10,9 @@ Here are the upcoming events. Feel free to add your name by clicking the Edit bu
 
 | Date - Time          | Room          | Presenter       |
 |----------------------|---------------|-------------------------------|
-| Fri Sep 17, 4:30-5PM | SICCS #102    | YOUR NAME HERE |
-| Fri Oct 1, 4:30-5PM |  SICCS #102             | YOUR NAME HERE        |
-| Fri Oct 15, 4:30-5PM |          SICCS #102     | YOUR NAME HERE        |
-| Fri Oct 29, 4:30-5PM | SICCS #102 | YOUR NAME HERE        |
-| Fri Nov 12, 4:30-5PM |         SICCS #102      | YOUR NAME HERE        |
-| Fri Nov 26, 4:30-5PM |            SICCS #102   | YOUR NAME HERE        |
+| Fri Sep 17, 4:30-5PM | SICCS #102    | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES |
+| Fri Oct 1, 4:30-5PM |  SICCS #102             | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
+| Fri Oct 15, 4:30-5PM |          SICCS #102     | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
+| Fri Oct 29, 4:30-5PM | SICCS #102 | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
+| Fri Nov 12, 4:30-5PM |         SICCS #102      | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
+| Fri Nov 26, 4:30-5PM |            SICCS #102   | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
