@@ -1,29 +1,18 @@
-# SICCS Seminars wiki page
+# Computational Techniques and Systems Seminar 
 
-Welcome to the seminars wiki!
+The goal of the seminar is to have short research talks by either professors or research students.
+Each presenter should focus on some compute-based problem they are working on (or want some help working on), along with specific computational ideas/challenges.
+There is no predefined format for your presentation. You can prepare a slide, show information on web-pages, demo some application, or only have a stand-up pitch with no visual support. 
+For those who want, the sessions will be followed by a happy hour.
 
-## Lightning Talks
-
-The goal of the lightning talk series is to have **TWO OR THREE** faculty members to give short talks (2-minute pitches) about their current research topic (or a vision topic). We want to trigger discussions and foster potential collaborations in a more informal way.
-
-There is no predefined format for your presentation. You can prepare a slide, show information on web-pages, demo some application, or only have a stand-up pitch with no support. 
-
-Lightning talks are scheduled to happen on the **first Monday of the month**. For those who want, the sessions will be followed by a happy hour.
-
-Here are the upcoming events. Feel free to add your name or igor.steinmacher@nau.edu to volunteer.
+Here are the upcoming events. Feel free to add your name by clicking the Edit button in the upper right (or email toby.hocking@nau.edu).
 
 
 | Date - Time          | Room          | Presenters (max. 3/day)       |
 |----------------------|---------------|-------------------------------|
-| Feb-3-2019 - 4:40PM  | SICCS #223    | Dr. Morgan Vigil-Hayes        |
-| .                    |               | YOUR NAME HERE        |
-| .                    |               | YOUR NAME HERE        |
-| Mar-2-2020 - 4:40PM  | SICCS #223    | YOUR NAME HERE        |
-| .                    |               | YOUR NAME HERE        |
-| .                    |               | YOUR NAME HERE        |
-| Apr-6-2020 - 4:40PM  | SICCS #223    | YOUR NAME HERE        |
-| .                    |               | YOUR NAME HERE        |
-| .                    |               | YOUR NAME HERE        |
-| May-4-2020 - 4:40PM  | SICCS #223    | YOUR NAME HERE        |
-| .                    |               | YOUR NAME HERE        |
-| .                    |               | YOUR NAME HERE        |
+| Fri Sep 17, 4:30-5PM | SICCS #102    | YOUR NAME HERE |
+| Fri Oct 1, 4:30-5PM |  SICCS #102             | YOUR NAME HERE        |
+| Fri Oct 15, 4:30-5PM |          SICCS #102     | YOUR NAME HERE        |
+| Fri Oct 29, 4:30-5PM | SICCS #102 | YOUR NAME HERE        |
+| Fri Nov 12, 4:30-5PM |         SICCS #102      | YOUR NAME HERE        |
+| Fri Nov 26, 4:30-5PM |            SICCS #102   | YOUR NAME HERE        |
