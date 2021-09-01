@@ -8,7 +8,7 @@ For those who want, the sessions will be followed by a happy hour.
 Here are the upcoming events. Feel free to add your name by clicking the Edit button in the upper right (or email toby.hocking@nau.edu).
 
 
-| Date - Time          | Room          | Presenters (max. 3/day)       |
+| Date - Time          | Room          | Presenter       |
 |----------------------|---------------|-------------------------------|
 | Fri Sep 17, 4:30-5PM | SICCS #102    | YOUR NAME HERE |
 | Fri Oct 1, 4:30-5PM |  SICCS #102             | YOUR NAME HERE        |
