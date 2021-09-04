@@ -10,9 +10,9 @@ Here are the upcoming events. Feel free to add your name by clicking the Edit bu
 
 | Date - Time          | Room          | Presenter       |
 |----------------------|---------------|-------------------------------|
-| Fri Sep 17, 4:30-5PM | SICCS #102    | Toby Dylan Hocking, Success Stories from ten years (2012-2021) with [RGSOC](https://tdhock.github.io/blog/2021/RGSOC21/) |
-| Fri Oct 1, 4:30-5PM |  SICCS #102             | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
-| Fri Oct 15, 4:30-5PM |          SICCS #102     | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
-| Fri Oct 29, 4:30-5PM | SICCS #102 | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
-| Fri Nov 12, 4:30-5PM |         SICCS #102      | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
-| Fri Nov 26, 4:30-5PM |            SICCS #102   | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
+| Fri Sep 17, 4-4:30PM | SICCS #102    | Toby Dylan Hocking, Success Stories from ten years (2012-2021) with [RGSOC](https://tdhock.github.io/blog/2021/RGSOC21/) |
+| Fri Oct 1, |  SICCS #102             | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
+| Fri Oct 15, |          SICCS #102     | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
+| Fri Oct 29, | SICCS #102 | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
+| Fri Nov 12, |         SICCS #102      | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
+| Fri Nov 26, |            SICCS #102   | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
