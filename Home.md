@@ -10,7 +10,7 @@ Here are the upcoming events. Feel free to add your name by clicking the Edit bu
 
 | Date - Time          | Room          | Presenter       |
 |----------------------|---------------|-------------------------------|
-| Fri Sep 17, 4-4:30PM | SICCS #102    | Toby Dylan Hocking, Success Stories from ten years (2012-2021) with [RGSOC](https://tdhock.github.io/blog/2021/RGSOC21/) |
+| Fri Sep 17, 4-4:30PM | SICCS #102    | Toby Dylan Hocking, Success Stories from ten years (2012-2021) with [RGSOC](https://tdhock.github.io/blog/2021/RGSOC21/) Abstract: Google Summer of Code pays college students from around the world to write free/open-source code. I have mentored various students over the last ten years, who worked to write new R packages or improve existing ones. I will share a few success stories about good software that has been written to support my research, good students that have been recruited, and explain how you can participate next year. (as a student or mentor) |
 | Fri Oct 1, |  SICCS #102             | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
 | Fri Oct 15, |          SICCS #102     | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
 | Fri Oct 29, | SICCS #102 | YOUR NAME HERE WITH OPTIONAL TALK TITLE / ABSTRACT / LINK TO SLIDES       |
