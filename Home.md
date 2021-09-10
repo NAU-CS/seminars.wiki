@@ -3,7 +3,7 @@
 The goal of the seminar is to have short research talks by either professors or research students.
 Each presenter should focus on some compute-based problem they are working on (or want some help working on), along with specific computational ideas/challenges.
 There is no predefined format for your presentation. You can prepare a slide, show information on web-pages, demo some application, or only have a stand-up pitch with no visual support. 
-For those who want, the sessions will be followed by a happy hour at Grand Canyon Brewery starting at 4:30PM.
+For those who want, the sessions will be followed by a happy hour at Grand Canyon Brewery, walking over from SICCS 102 together at 4:30PM.
 
 Here are the upcoming events. Feel free to add your name by clicking the Edit button in the upper right (or email toby.hocking@nau.edu).
 
